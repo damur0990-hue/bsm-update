@@ -4,3 +4,6 @@
 *.xml
 *.bsmlic
 *발급*
+
+# Claude가 보내 준 안내·그림(올리지 않음)
+Claude outputs/
